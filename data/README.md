@@ -1,0 +1,1 @@
+The application creates its demonstration .db files in this directory the first time it runs. These files are local runtime data and are excluded from Git. The stored values are Base64-encoded text for delimiter safety; Base64 is not encryption.
